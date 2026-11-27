@@ -1,0 +1,1 @@
+{"name":"Crypto Alerts","short_name":"CryptoAlerts","description":"Live crypto news, price alerts, token unlocks","start_url":"./index.html","display":"standalone","background_color":"#0b0e11","theme_color":"#f0b90b","orientation":"portrait","icons":[{"src":"icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
